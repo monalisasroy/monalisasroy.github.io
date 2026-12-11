@@ -8,7 +8,7 @@ Quantum and quantum-inspired solutions for simulations, optimisation, forecastin
 
 I am a quantum physicist with a PhD in quantum many-body physics who develops quantum and tensor-network algorithms for simulations, optimisation problems, forecasting, and studying complex and emergent phenomena in both quantum and classical systems.
 
-Finding a low-cost route through a network, estimating the probability of a rare and extreme event, simulating a strongly correlated material: each of these means searching among possibilities whose number grows exponentially with the size of the problem. Tensor networks and certain quantum circuits can find and use the low-dimensional structure hidden inside that growth. I have developed these methods for more than ten years and applied them across quantum physics problems and in industry, in finance, logistics, mobility and energy.
+Finding a low-cost route through a network, estimating the probability of a rare and extreme event, simulating a strongly correlated material: each of these means searching among possibilities whose number grows exponentially with the size of the problem. Tensor networks and certain quantum circuits can find and use the low-dimensional structure hidden inside that growth. I have developed these methods for more than ten years and applied them across quantum physics problems and in industry, in finance, logistics, mobility, and energy.
 
 ## Why quantum
 
@@ -20,11 +20,11 @@ Five friends each picking one of four burgers already make 1,024 possible orders
 - **Frustrated magnets.** One model of frustrated spin chains, with frustration as its single dial, for two real crystals.
 - **Topological phases in cold atoms and chains.** A test showing that one proposed platform for Majorana qubits loses its protection to a single weak impurity.
 - **Information dynamics.** A universal 2/3 rule for the bright fringes at the edge of a quantum light cone, the figure above.
-- **Effect of measurements, resets, dissipation and noise.** The entanglement that a record of reset times reveals, tested on superconducting qubits.
-- **Tensor networks beyond quantum physics.** Quantum dynamics, random processes and optimisation on the computers we already have.
+- **Effect of measurements, resets, dissipation, and noise.** The entanglement that a record of reset times reveals, tested on superconducting qubits.
+- **Tensor networks beyond quantum physics.** Quantum dynamics, random processes, and optimisation on the computers we already have.
 - **Rare and extreme events.** The odds of a rare event computed directly from the rules of the process.
-- **Optimisation on quantum and classical hardware.** Quantum, quantum-inspired and classical solvers benchmarked side by side on problems from industry.
-- **Forecasting with quantum systems.** Quantum reservoirs designed in simulation for wind, weather and volatility.
+- **Optimisation on quantum and classical hardware.** Quantum, quantum-inspired, and classical solvers benchmarked side by side on problems from industry.
+- **Forecasting with quantum systems.** Quantum reservoirs designed in simulation for wind, weather, and volatility.
 
 ## Papers
 
