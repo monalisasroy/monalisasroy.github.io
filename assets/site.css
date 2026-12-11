@@ -159,6 +159,8 @@ ol.timeline .bar::before {
   border-left: 3.5px solid transparent; border-right: 3.5px solid transparent; border-bottom: 6px solid var(--accent);
 }
 ol.timeline .what .meta { display: block; margin-top: 0.15rem; }
+ol.timeline.affil .span { width: auto; align-items: flex-start; text-align: left; }
+ol.timeline .jlogo { display: block; height: 30px; width: auto; max-width: 150px; object-fit: contain; object-position: left center; margin: 0.2rem 0 0.45rem; }
 @media (max-width: 600px) { ol.timeline > li { grid-template-columns: 4.6rem 1fr; } ol.timeline .span { width: 4rem; } }
 
 /* collaborators' institutions */
