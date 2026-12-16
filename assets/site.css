@@ -212,3 +212,12 @@ details.answer summary, details.talks summary { cursor: pointer; color: var(--ac
 details.answer summary::-webkit-details-marker, details.talks summary::-webkit-details-marker { display: none; }
 details.answer[open] summary { display: none; }
 details.answer summary, details.talks summary { margin: 0.4rem 0 0.8rem; font-size: var(--fs-small); }
+
+/* footer bar, in the manner of the top bar */
+footer.site { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; margin: 0; padding: 0; border-top: 1px solid var(--rule);
+  background: rgba(13, 13, 17, 0.86); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+body { padding-bottom: 3.4rem; }
+footer.site .inner { max-width: 44rem; margin: 0 auto; padding: 0.7rem 1.5rem; font-size: var(--fs-small); color: var(--ink-soft);
+  display: flex; flex-wrap: wrap; gap: 0.3rem 1.4rem; align-items: baseline; justify-content: space-between; }
+footer.site .inner > a { margin-left: auto; }
+footer.site .links { display: flex; flex-wrap: wrap; gap: 0.3rem 1.4rem; }

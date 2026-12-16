@@ -133,3 +133,10 @@
   function centre() { if (box.scrollWidth > box.clientWidth) box.scrollLeft = box.scrollWidth * 0.61 - box.clientWidth / 2; }
   centre(); window.addEventListener("load", centre);
 })();
+
+(function () {
+  var c = document.getElementById("cy");
+  if (!c) return;
+  var from = +c.getAttribute("data-from"), now = new Date().getFullYear();
+  if (now > from) c.textContent = from + "-" + now;
+})();
