@@ -190,3 +190,25 @@ dl.repos dt a { color: var(--ink); border-bottom-color: var(--accent-dim); }
 dl.repos a.herolink { display: block; border: none; }
 dl.repos .hero { display: block; width: 100%; height: auto; border-radius: 10px; margin: 0.25rem 0 0.9rem; background: #0d0d11; }
 dl.repos .meta { margin-bottom: 0; }
+
+/* Research walk: the schematic world, one grey for land, the walk in the accent */
+figure.world { margin: 2rem 0 0; }
+.worldscroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+svg.worldmap { display: block; width: 100%; min-width: 720px; height: auto; }
+svg.worldmap .walkpath path { fill: none; stroke: #4eada5; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+svg.worldmap .walkdots circle { fill: #e4e9ea; }
+svg.worldmap .walklabels text { fill: #a7b0b2; font-size: 34px; font-family: "Spectral", Georgia, serif; paint-order: stroke; stroke: #0d0d11; stroke-width: 9px; stroke-linejoin: round; }
+/* The banner at the end of the Vision; on a phone it keeps a readable size and scrolls sideways */
+figure.banner { margin: 1.6rem 0 0; }
+figure.banner .bannerscroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+figure.banner img { display: block; width: 100%; min-width: 640px; height: auto; border-radius: 10px; }
+/* What opens on request: the rest of a field paragraph, the answer in About, the list of presentations */
+button.more { display: none; font: inherit; font-size: var(--fs-small); color: var(--accent); background: none; border: 0; padding: 0; margin-left: 0.35rem; cursor: pointer; }
+.js p.fold .rest { display: none; }
+.js p.fold button.more { display: inline; }
+.js p.fold.open .rest { display: inline; }
+.js p.fold.open button.more { display: none; }
+details.answer summary, details.talks summary { cursor: pointer; color: var(--accent); list-style: none; }
+details.answer summary::-webkit-details-marker, details.talks summary::-webkit-details-marker { display: none; }
+details.answer[open] summary { display: none; }
+details.answer summary, details.talks summary { margin: 0.4rem 0 0.8rem; font-size: var(--fs-small); }

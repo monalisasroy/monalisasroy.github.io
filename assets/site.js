@@ -120,3 +120,16 @@
     if (still) { v.removeAttribute("autoplay"); v.pause(); }
   });
 })();
+
+(function () {
+  document.documentElement.classList.add("js");
+  Array.prototype.slice.call(document.querySelectorAll("p.fold button.more")).forEach(function (b) {
+    b.addEventListener("click", function () { b.parentNode.classList.add("open"); });
+  });
+})();
+(function () {
+  var box = document.querySelector(".worldscroll");
+  if (!box) return;
+  function centre() { if (box.scrollWidth > box.clientWidth) box.scrollLeft = box.scrollWidth * 0.61 - box.clientWidth / 2; }
+  centre(); window.addEventListener("load", centre);
+})();
